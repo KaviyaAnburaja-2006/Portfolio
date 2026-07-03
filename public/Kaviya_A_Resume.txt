@@ -1,0 +1,61 @@
+KAVIYA A
+Contact: 9751841402
+Email: kaviyaanburaja2006@gmail.com
+GitHub: github.com/KaviyaAnburaja2006
+LinkedIn: linkedin.com/in/kaviyaa-ab75a22a1
+LeetCode: https://leetcode.com/u/Kaviya_2706/
+ABOUT ME
+Final-year AI & Data Science student with strong skills in Core Java, SQL, OOP, and DSA. Seeking a Software/Java Developer role to apply my programming, problem-solving, and software development skills.
+SKILLS
+Technical Skills
+Languages: Java, Python, C
+Full Stack: HTML, CSS, JavaScript
+Databases: SQL, MySQL
+Analytics & BI: Power BI
+AI / NLP: NLP, DL, ML
+Core Concepts: OOPS, DSA, DBMS
+TOOLS & TECHNOLOGIES
+•
+Git/GitHub
+•
+VS Code
+CERTIFICATIONS
+•
+Design & Implementation of Human-Computer Interface — Elite (NPTEL)
+•
+Privacy and Security in Online Social Media (NPTEL)
+•
+Deloitte – Data Analytics Job Simulation
+ACHIEVEMENTS
+•
+DevSpark'25 - 24-hr hackathon, KPR Institute of Engineering and Technology
+•
+CRYPTERA 2026 - Final Round, Coimbatore Institute of Technology
+•
+Hackathon Participant - Skill Sync Analyser | KPR Institute of Engineering & Technology
+•
+Workshop - Vehicular Ad-Hoc Networks (VANET) | CIT, PINNACLE 2K24
+INTERNSHIP
+Data Analyst Intern — I-Bacus Technology
+•
+Analyzed candy factory production and sales data using Python to identify trends and business insights through EDA.
+•
+Created interactive visualizations and performance reports using Pandas, NumPy, and Matplotlib to support data-driven decisions.
+EDUCATION
+B.Tech - Artificial Intelligence and Data Science
+Dr.N.G.P Institute of Technology, Coimbatore 2023–2027
+CGPA: 8.00
+HSC (Class 12)
+Victory Higher Secondary School 2023
+Mark Percentage: 85.3%
+SSLC (Class 10)
+ST. Theresa's Girls Higher Secondary School 2021
+PROJECTS
+Email Validation
+Built a Python email validation tool using Tkinter. Supports single/bulk validation, file import, and result export with visual analytics.
+Spam Detection System
+Built an NLP-based spam detection system using TF-IDF and Naive Bayes. Deployed with Streamlit for real-time message classification.
+Skill Sync Analyzer
+Developed an NLP-based resume screening system using Python, React.js, Flask, and Scikit-learn. Automated skill matching and candidate evaluation with analytics-driven insights.
+Synthetic Biometric Voting
+Developed a secure biometric voting system with fingerprint authentication and real-time election monitoring using Java, React.js, and MySQL.
